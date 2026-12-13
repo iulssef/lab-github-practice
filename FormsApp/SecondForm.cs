@@ -12,5 +12,8 @@ public class SecondForm : Form
         back.Click += (s, e) => Close();
         Controls.Add(label);
         Controls.Add(back);
+        var hello = new Button { Text = "Привет", Location = new Point(160, 70), Width = 120 };
+        hello.Click += (s, e) => MessageBox.Show("Привет из ветки Addfunction!");
+        Controls.Add(hello);
     }
 }
