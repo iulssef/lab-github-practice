@@ -1,0 +1,16 @@
+# временные файлы Visual Studio и сборки
+.vs/
+bin/
+obj/
+build/
+*.user
+*.suo
+*.log
+*.tmp
+# загружаемое и создаваемое скриптами
+B_faces/opencv/
+result.jpg
+C_nuget/packages/
+C_nuget/DemoApp/cache/
+C_nuget/package-id.txt
+*.nupkg
