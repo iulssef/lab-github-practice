@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- netstandard2.0 подходит и для .NET Core 3.1, и для новых версий .NET -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <PackageId>AppLogger.ChangeMe</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>student</Authors>
+    <Company>student</Company>
+    <Description>Учебный логгер для лабораторной работы 5</Description>
+  </PropertyGroup>
+</Project>
